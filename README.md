@@ -11,14 +11,19 @@ cd api-ui-automation-framework
 Подготовка окружения
 Создание виртуального окружения:
 python -m venv venv
+
 Активация (Windows):
 venv\Scripts\activate
+
 Установка зависимостей
 pip install -r requirements.txt
+
 Установка браузеров
 playwright install
+
 Запуск тестов
 pytest
+
 Формирование отчета
 pytest --alluredir=allure-results
 allure serve allure-results
