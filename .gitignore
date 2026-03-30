@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+log/
+
+# Test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+coverage.xml
+
+# Allure
+allure-results/
+allure-report/
+tmp/
+allureres/
+
+# Build / dist
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Database / local configs
+*.sqlite3
+local_settings.py
+
+# Docker (если появятся)
+*.pid
+
+# Secrets (очень важно 🔥)
+.env.*
+config/local_config.py
+
+# Test data (если используешь)
+test_data/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Type checkers
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Ruff
+.ruff_cache/

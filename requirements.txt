@@ -1,0 +1,9 @@
+pytest==8.1.1
+pytest-playwright
+playwright
+requests==2.31.0
+SQLAlchemy==2.0.29
+psycopg2-binary==2.9.9
+pydantic==2.6.4
+PyJWT==2.8.0
+allure-pytest==2.13.4

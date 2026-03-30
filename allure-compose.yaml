@@ -1,0 +1,15 @@
+version: "3"
+
+services:
+  allure_report:
+    container_name: allure_report
+    image: frankescobar/allure-docker-service
+
+    volumes:
+      - ./allure-results:/app/allure-results
+      - ./allure-report:/app/default-reports
+
+    command: >
+      allure generate /app/allure-results 
+      -o /app/default-reports 
+      --clean

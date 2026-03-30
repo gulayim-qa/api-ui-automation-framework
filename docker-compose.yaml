@@ -1,0 +1,23 @@
+version: "3"
+
+services:
+  test_runner:
+    image: python:3.11
+    container_name: test_runner
+
+    working_dir: /tests_project
+
+    volumes:
+      - .:/tests_project
+      - ./allure-results:/tests_project/allure-results
+
+    command: >
+      sh -c "pip install -r requirements.txt &&
+             pytest --alluredir=allure-results tests/"
+
+    environment:
+      - ENV=test
+      - DOCKER_CONTAINER=true
+
+    ports:
+      - "5432:5432"
